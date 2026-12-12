@@ -6,15 +6,15 @@
     "slug": "nnaf-main-website",
     "status": "up",
     "uptime": "99.81%",
-    "uptimeDay": "99.49%",
-    "uptimeWeek": "99.75%",
-    "uptimeMonth": "99.94%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.82%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.65%",
-    "time": 1279,
-    "timeDay": 7472,
-    "timeWeek": 12538,
-    "timeMonth": 4190,
-    "timeYear": 1329,
+    "time": 1278,
+    "timeDay": 7516,
+    "timeWeek": 12536,
+    "timeMonth": 4188,
+    "timeYear": 1328,
     "dailyMinutesDown": {
       "2025-12-17": 999,
       "2025-12-16": 390,
@@ -27,8 +27,7 @@
       "2026-07-05": 25,
       "2026-07-26": 9,
       "2026-07-25": 15,
-      "2026-12-08": 18,
-      "2026-12-11": 7
+      "2026-12-08": 18
     }
   },
   {
@@ -42,11 +41,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 418,
-    "timeDay": 340,
-    "timeWeek": 404,
+    "time": 419,
+    "timeDay": 363,
+    "timeWeek": 392,
     "timeMonth": 352,
-    "timeYear": 358,
+    "timeYear": 357,
     "dailyMinutesDown": {
       "2026-03-06": 21
     }
@@ -63,10 +62,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 420,
-    "timeDay": 389,
-    "timeWeek": 453,
-    "timeMonth": 411,
-    "timeYear": 410,
+    "timeDay": 341,
+    "timeWeek": 437,
+    "timeMonth": 406,
+    "timeYear": 409,
     "dailyMinutesDown": {
       "2026-04-15": 23
     }
@@ -82,11 +81,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 756,
-    "timeDay": 555,
-    "timeWeek": 703,
-    "timeMonth": 694,
-    "timeYear": 781,
+    "time": 755,
+    "timeDay": 456,
+    "timeWeek": 665,
+    "timeMonth": 677,
+    "timeYear": 780,
     "dailyMinutesDown": {
       "2026-02-05": 21,
       "2026-04-30": 33,

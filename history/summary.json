@@ -4,17 +4,17 @@
     "url": "https://abortionfunds.org",
     "icon": "https://abortionfunds.org/wp-content/uploads/fbrfg/favicon-32x32.png",
     "slug": "nnaf-main-website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.81%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.92%",
-    "time": 1397,
-    "timeDay": 1368,
-    "timeWeek": 8129,
-    "timeMonth": 5917,
-    "timeYear": 1476,
+    "time": 1396,
+    "timeDay": 752,
+    "timeWeek": 6725,
+    "timeMonth": 5756,
+    "timeYear": 1472,
     "dailyMinutesDown": {
       "2026-05-20": 35,
       "2026-06-04": 80,
@@ -25,7 +25,8 @@
       "2026-07-05": 25,
       "2026-07-26": 9,
       "2026-07-25": 15,
-      "2026-12-08": 18
+      "2026-12-08": 18,
+      "2026-12-18": 0
     }
   },
   {
